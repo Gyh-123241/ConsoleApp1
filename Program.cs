@@ -12,6 +12,7 @@ internal class Program
         double assistScore = 0;
         double survivalScore = 0;
         string gamer = "";
+        int a = 0;
        
             Console.WriteLine("请输入你的名字：");
         name = Console.ReadLine();
